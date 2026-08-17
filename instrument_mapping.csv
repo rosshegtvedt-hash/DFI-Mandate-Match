@@ -1,0 +1,37 @@
+institution,raw_instrument,canonical_instrument,notes
+IFC,Loan,Senior debt,"IFC's 'Loan' does not distinguish senior from subordinated. Treated as senior debt, which is the large majority of IFC's book."
+IFC,Equity,Equity,
+IFC,Guarantee,Guarantee,
+IFC,Risk Management,,"Hedging and derivative products. No equivalent in this project's instrument vocabulary, so deliberately left unmapped rather than forced into one."
+DFC,Direct Lending,Senior debt,
+DFC,Unfunded Guaranty,Guarantee,
+DFC,Political Risk Insurance,Political risk insurance,
+DFC,Political Risk Insurance (Annex),Political risk insurance,
+DFC,Equity,Equity,
+DFC,Technical Assistance,Technical assistance / grant,
+DFC,Redacted,,DFC withheld the instrument on these records.
+EBRD,Debt,Senior debt,"EBRD's 'Debt' is a single coarse bucket covering senior AND subordinated lending. Mapped to senior debt because that is the bulk of it, but EBRD subordinated-debt activity is therefore invisible here."
+EBRD,Equity,Equity,
+EBRD,Guarantee,Guarantee,
+EBRD,Debt + Equity,Senior debt,"Combined instrument: this deal counts as evidence for BOTH senior debt and equity."
+EBRD,Debt + Equity,Equity,Combined instrument - see the paired row.
+EBRD,Debt + Guarantee,Senior debt,Combined instrument - see the paired row.
+EBRD,Debt + Guarantee,Guarantee,Combined instrument - see the paired row.
+EBRD,Equity + Guarantee,Equity,Combined instrument - see the paired row.
+EBRD,Equity + Guarantee,Guarantee,Combined instrument - see the paired row.
+EBRD,Debt + Equity + Guarantee,Senior debt,Combined instrument - see the paired rows.
+EBRD,Debt + Equity + Guarantee,Equity,Combined instrument - see the paired rows.
+EBRD,Debt + Equity + Guarantee,Guarantee,Combined instrument - see the paired rows.
+Proparco,Prêt,Senior debt,"French for 'loan'. Like IFC's 'Loan' and EBRD's 'Debt', it does not distinguish senior from subordinated."
+Proparco,prêt durable,Senior debt,"'Sustainable loan' - a lower-case variant of Prêt in the source data."
+Proparco,Prise de participation,Equity,French for 'equity stake'.
+Proparco,Prise de participation de 15 MUSD,Equity,"Equity. The deal size has been typed into the instrument field at source; the label is left verbatim rather than corrected."
+Proparco,Fds Propres,Equity,"Abbreviation of 'fonds propres' (own funds / equity)."
+Proparco,Garantie,Guarantee,French for 'guarantee'.
+Proparco,garantie,Guarantee,Lower-case variant of Garantie in the source data.
+Proparco,Gar Donnée,Guarantee,"Abbreviation of 'garantie donnée' (guarantee given)."
+Proparco,Subvention,Technical assistance / grant,French for 'grant'.
+Proparco,Accompagnement technique,Technical assistance / grant,French for 'technical support'.
+Proparco,Obligation,Senior debt,"French for 'bond'. This vocabulary has no separate bond instrument; a subscribed bond is debt, and senior is the default reading. Flagged here because the source does not state seniority."
+Proparco,Autres titres,,"'Other securities' - too vague to place. Could be debt or equity, so deliberately unmapped."
+Proparco,Prêt sousjacent des obligations souscrites par Proparco,,"'Underlying loan of the bonds subscribed by Proparco' - a structure, not a clean instrument. One record; deliberately unmapped rather than forced."

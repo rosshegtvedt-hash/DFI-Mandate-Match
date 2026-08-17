@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node / Next.js (web front-end)
+web/node_modules/
+web/.next/
+web/out/
+
+# Local tooling
+.claude/

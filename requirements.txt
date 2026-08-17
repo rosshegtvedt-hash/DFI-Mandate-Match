@@ -1,0 +1,6 @@
+# Matching engine
+pandas
+
+# Interactive app
+streamlit
+altair
